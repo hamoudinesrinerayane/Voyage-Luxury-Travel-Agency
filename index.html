@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voyage | Luxury Travel Agency</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="preloader">
+<i class="fas fa-plane plane-loader"></i>
+</div>
+
+<header class="header">
+<div class="destination-slideshow">
+<div class="destination-slide active" style="background-image: url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');"></div>
+<div class="destination-slide" style="background-image: url('https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');"></div>
+<div class="destination-slide" style="background-image: url('https://images.unsplash.com/photo-1470114716159-e389f8712fda?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');"></div>
+<div class="destination-slide" style="background-image: url('https://images.unsplash.com/photo-1508672019048-805c876b67e2?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');"></div>
+</div>
+<div class="overlay"></div>
+
+<nav class="navbar">
+<a href="#" class="logo">
+<i class="fas fa-plane-departure logo-icon"></i>
+<span>Voyage</span>
+</a>
+
+<ul class="nav-links">
+<li><a href="#">Home</a></li>
+<li><a href="#">Destinations</a></li>
+<li><a href="#">Tours</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+<li><button class="cta-button">Book Now <i class="fas fa-arrow-right"></i></button></li>
+</ul>
+
+<button class="mobile-menu-btn" id="mobile-menu-btn">
+<i class="fas fa-bars"></i>
+</button>
+</nav>
+
+<div class="header-content">
+<h1>Discover The World With Us</h1>
+<p>Experience unforgettable journeys to the most breathtaking destinations on Earth. Let us craft your perfect vacation.</p>
+
+<div class="search-container">
+<div class="search-tabs">
+<div class="search-tab active">Flights</div>
+<div class="search-tab">Hotels</div>
+<div class="search-tab">Packages</div>
+</div>
+<form class="search-form">
+<div class="form-group">
+<label for="destination">Destination</label>
+<input type="text" id="destination" class="form-control" placeholder="Where to?">
+</div>
+<div class="form-group">
+<label for="check-in">Check In</label>
+<input type="date" id="check-in" class="form-control">
+</div>
+<div class="form-group">
+<label for="check-out">Check Out</label>
+<input type="date" id="check-out" class="form-control">
+</div>
+<div class="form-group">
+<label for="travelers">Travelers</label>
+<select id="travelers" class="form-control">
+<option value="1">1 Traveler</option>
+<option value="2">2 Travelers</option>
+<option value="3">3 Travelers</option>
+<option value="4">4 Travelers</option>
+<option value="5+">5+ Travelers</option>
+</select>
+</div>
+<button type="submit" class="search-btn">Search <i class="fas fa-search"></i></button>
+</form>
+</div>
+</div>
+
+<div class="scroll-down">
+<i class="fas fa-chevron-down"></i>
+</div>
+</header>
+
+<div class="overlay-mobile" id="overlay-mobile"></div>
+<div class="mobile-nav" id="mobile-nav">
+<ul class="mobile-nav-links">
+<li><a href="#">Home</a></li>
+<li><a href="#">Destinations</a></li>
+<li><a href="#">Tours</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+<div class="mobile-cta">
+<button class="cta-button">Book Now <i class="fas fa-arrow-right"></i></button>
+</div>
+</div>
+
+<section class="editorial-hotels" style="padding: 80px 5%; background: #f9f5f0; font-family: 'Georgia', serif;">
+<div class="container" style="max-width: 1400px; margin: 0 auto;">
+<div class="section-header" style="text-align: center; margin-bottom: 60px;">
+<span style="display: block; color: #b8860b; letter-spacing: 3px; margin-bottom: 15px; font-size: 1.1rem;">CURATED LUXURY</span>
+<h2 style="font-size: 2.8rem; color: #333; font-weight: 400; line-height: 1.3;">
+<em style="font-style: italic; font-weight: 700; color: #0f4c81;">Exceptional</em> Stays Around the Globe
+</h2>
+</div>
+
+<div class="hotel-feature" style="display: flex; margin-bottom: 120px; position: relative;">
+<div class="hotel-image" style="flex: 1; position: relative; z-index: 1;">
+<div style="width: 100%; padding-top: 125%; position: relative; overflow: hidden; background: #ddd;">
+<img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+alt="Aman Tokyo"
+style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+<div style="position: absolute; bottom: 30px; left: 30px; background: rgba(15, 76, 129, 0.9); color: white; padding: 15px 25px; max-width: 80%;">
+<span style="display: block; font-size: 0.9rem; margin-bottom: 5px;">Tokyo, Japan</span>
+<h3 style="font-size: 1.8rem; font-weight: 600;">Aman Tokyo</h3>
+</div>
+</div>
+<div style="position: absolute; bottom: -30px; right: -30px; width: 200px; height: 200px; background: #b8860b; z-index: -1;"></div>
+</div>
+<div class="hotel-content" style="flex: 1; padding: 60px 40px; display: flex; flex-direction: column; justify-content: center;">
+<div style="max-width: 500px; margin-left: 40px;">
+<div style="display: flex; align-items: center; margin-bottom: 30px;">
+<div style="width: 50px; height: 1px; background: #b8860b; margin-right: 15px;"></div>
+<span style="font-size: 0.9rem; color: #b8860b;">URBAN SANCTUARY</span>
+</div>
+<p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 30px;">
+Rising above the bustling metropolis, Aman Tokyo offers a serene retreat blending contemporary design with traditional Japanese aesthetics. The minimalist interiors feature washi paper screens and stone baths, while floor-to-ceiling windows frame breathtaking cityscapes.
+</p>
+<div style="display: flex; align-items: center; margin-bottom: 40px;">
+<div style="margin-right: 40px;">
+<span style="display: block; font-size: 0.9rem; color: #777;">Starting from</span>
+<span style="font-size: 1.8rem; color: #0f4c81; font-weight: 600;">$1,100</span>
+</div>
+<div>
+<div style="color: #b8860b; font-size: 0.9rem; margin-bottom: 5px;">
+★ ★ ★ ★ ★
+</div>
+<span style="font-size: 0.9rem; color: #777;">4.9 (428 reviews)</span>
+</div>
+</div>
+<a href="#" style="display: inline-block; color: #0f4c81; font-weight: 600; text-decoration: none; border-bottom: 2px solid #0f4c81; padding-bottom: 5px; transition: all 0.3s ease;">
+Discover more <span style="font-size: 0.9rem;">→</span>
+</a>
+</div>
+</div>
+</div>
+
+<div class="hotel-feature" style="display: flex; margin-bottom: 120px; flex-direction: row-reverse; position: relative;">
+<div class="hotel-image" style="flex: 1; position: relative; z-index: 1;">
+<div style="width: 100%; padding-top: 125%; position: relative; overflow: hidden; background: #ddd;">
+<img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+alt="Four Seasons Bora Bora"
+style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+<div style="position: absolute; bottom: 30px; left: 30px; background: rgba(15, 76, 129, 0.9); color: white; padding: 15px 25px; max-width: 80%;">
+<span style="display: block; font-size: 0.9rem; margin-bottom: 5px;">Bora Bora, French Polynesia</span>
+<h3 style="font-size: 1.8rem; font-weight: 600;">Four Seasons Bora Bora</h3>
+</div>
+</div>
+<div style="position: absolute; bottom: -30px; left: -30px; width: 200px; height: 200px; background: #b8860b; z-index: -1;"></div>
+</div>
+<div class="hotel-content" style="flex: 1; padding: 60px 40px; display: flex; flex-direction: column; justify-content: center;">
+<div style="max-width: 500px; margin-right: 40px;">
+<div style="display: flex; align-items: center; margin-bottom: 30px;">
+<div style="width: 50px; height: 1px; background: #b8860b; margin-right: 15px;"></div>
+<span style="font-size: 0.9rem; color: #b8860b;">TROPICAL PARADISE</span>
+</div>
+<p style="font-size: 1.1rem; line-height: 1.8; color: #555; margin-bottom: 30px;">
+Set on a private motu with powder-white beaches and a vibrant coral reef, these overwater bungalows offer glass floor panels revealing the marine life below. Each villa features a private plunge pool and breathtaking views of Mount Otemanu.
+</p>
+<div style="display: flex; align-items: center; margin-bottom: 40px;">
+<div style="margin-right: 40px;">
+<span style="display: block; font-size: 0.9rem; color: #777;">Starting from</span>
+<span style="font-size: 1.8rem; color: #0f4c81; font-weight: 600;">$1,800</span>
+</div>
+<div>
+<div style="color: #b8860b; font-size: 0.9rem; margin-bottom: 5px;">
+★ ★ ★ ★ ★
+</div>
+<span style="font-size: 0.9rem; color: #777;">4.8 (512 reviews)</span>
+</div>
+</div>
+<a href="#" style="display: inline-block; color: #0f4c81; font-weight: 600; text-decoration: none; border-bottom: 2px solid #0f4c81; padding-bottom: 5px; transition: all 0.3s ease;">
+Discover more <span style="font-size: 0.9rem;">→</span>
+</a>
+</div>
+</div>
+</div>
+
+<div class="hotel-collection" style="margin-top: 80px;">
+<div style="text-align: center; margin-bottom: 60px;">
+<h3 style="font-size: 1.8rem; color: #333; font-weight: 400;">
+More <em style="font-style: italic; color: #0f4c81;">Exceptional</em> Properties
+</h3>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 40px;">
+<div class="hotel-card" style="position: relative;">
+<div style="width: 100%; padding-top: 120%; position: relative; overflow: hidden; margin-bottom: 20px;">
+<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+alt="Marina Bay Sands"
+style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1s ease;">
+</div>
+<h4 style="font-size: 1.3rem; color: #333; margin-bottom: 10px;">Marina Bay Sands</h4>
+<div style="display: flex; align-items: center; margin-bottom: 15px;">
+<i class="fas fa-map-marker-alt" style="color: #b8860b; margin-right: 8px; font-size: 0.9rem;"></i>
+<span style="font-size: 0.9rem; color: #777;">Singapore</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center;">
+<span style="font-size: 1.1rem; color: #0f4c81; font-weight: 600;">From $650</span>
+<span style="font-size: 0.9rem; color: #b8860b;">★ 4.9</span>
+</div>
+</div>
+
+<div class="hotel-card" style="position: relative;">
+<div style="width: 100%; padding-top: 120%; position: relative; overflow: hidden; margin-bottom: 20px;">
+<img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+alt="The Plaza"
+style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1s ease;">
+</div>
+<h4 style="font-size: 1.3rem; color: #333; margin-bottom: 10px;">The Plaza Hotel</h4>
+<div style="display: flex; align-items: center; margin-bottom: 15px;">
+<i class="fas fa-map-marker-alt" style="color: #b8860b; margin-right: 8px; font-size: 0.9rem;"></i>
+<span style="font-size: 0.9rem; color: #777;">New York, USA</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center;">
+<span style="font-size: 1.1rem; color: #0f4c81; font-weight: 600;">From $950</span>
+<span style="font-size: 0.9rem; color: #b8860b;">★ 4.8</span>
+</div>
+</div>
+
+<div class="hotel-card" style="position: relative;">
+<div style="width: 100%; padding-top: 120%; position: relative; overflow: hidden; margin-bottom: 20px;">
+<img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
+alt="The Ritz Paris"
+style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1s ease;">
+</div>
+<h4 style="font-size: 1.3rem; color: #333; margin-bottom: 10px;">The Ritz Paris</h4>
+<div style="display: flex; align-items: center; margin-bottom: 15px;">
+<i class="fas fa-map-marker-alt" style="color: #b8860b; margin-right: 8px; font-size: 0.9rem;"></i>
+<span style="font-size: 0.9rem; color: #777;">Paris, France</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: center;">
+<span style="font-size: 1.1rem; color: #0f4c81; font-weight: 600;">From $1,500</span>
+<span style="font-size: 0.9rem; color: #b8860b;">★ 4.9</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="floating-hotel-showcase" style="padding: 150px 5% 100px; background: #0f4c81; position: relative; overflow: hidden;">
+<div class="islands-container" style="position: relative; height: 1200px;">
+<div class="hotel-island main-island active-island" data-island="main" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 600px; height: 600px; border-radius: 50%; background: linear-gradient(135deg, #0f4c81 0%, #00b4d8 100%); box-shadow: 0 40px 80px rgba(0,0,0,0.3); z-index: 3; transition: all 1s ease; display: flex; flex-direction: column; justify-content: center; padding: 60px; color: white;">
+<div class="hotel-content" style="opacity: 1; transform: scale(1); transition: all 0.8s ease;">
+<span style="display: block; color: #ff7e47; font-weight: 600; letter-spacing: 3px; margin-bottom: 20px;">FLAGSHIP PROPERTY</span>
+<h2 style="font-size: 2.8rem; margin-bottom: 30px; line-height: 1.2;">Aurora<br>Sky Resort</h2>
+<p style="line-height: 1.8; margin-bottom: 40px; font-size: 1.1rem; opacity: 0.9;">
+Perched atop a private Alaskan mountain, this glass-domed resort offers unparalleled Northern Lights viewing with Michelin-star dining and heated infinity pools.
+</p>
+<div style="display: flex; gap: 30px; margin-bottom: 40px;">
+<div>
+<span style="display: block; font-size: 0.9rem; opacity: 0.8;">Starting from</span>
+<span style="font-size: 2rem; font-weight: 700;">$2,400</span>
+</div>
+<div>
+<div style="color: #ff7e47; margin-bottom: 5px;">
+★ ★ ★ ★ ★
+</div>
+<span style="font-size: 0.9rem; opacity: 0.8;">5.0 (182 reviews)</span>
+</div>
+</div>
+<button style="background: #ff7e47; color: white; border: none; padding: 16px 40px; border-radius: 30px; font-weight: 600; cursor: pointer; align-self: flex-start; transition: all 0.3s ease;">
+Experience It <i class="fas fa-arrow-right" style="margin-left: 10px;"></i>
+</button>
+</div>
+</div>
+
+<div class="hotel-island" data-island="ocean" style="position: absolute; top: 20%; left: 15%; width: 300px; height: 300px; border-radius: 50%; background: linear-gradient(45deg, #0f4c81 0%, #0077b6 100%); box-shadow: 0 20px 50px rgba(0,0,0,0.2); z-index: 2; transition: all 1s ease; display: flex; flex-direction: column; justify-content: center; padding: 30px; color: white;">
+<div class="hotel-content" style="opacity: 0.7; transform: scale(0.9); transition: all 0.8s ease;">
+<h3 style="font-size: 1.5rem; margin-bottom: 15px;">Ocean<br>Spire</h3>
+<p style="font-size: 0.9rem; line-height: 1.6; opacity: 0.9; margin-bottom: 20px;">
+Dubai's newest underwater luxury tower
+</p>
+<span style="font-size: 1.3rem; font-weight: 600;">From $1,850</span>
+</div>
+</div>
+
+<div class="hotel-island" data-island="cloud" style="position: absolute; top: 70%; left: 75%; width: 350px; height: 350px; border-radius: 50%; background: linear-gradient(45deg, #0077b6 0%, #00b4d8 100%); box-shadow: 0 20px 50px rgba(0,0,0,0.2); z-index: 2; transition: all 1s ease; display: flex; flex-direction: column; justify-content: center; padding: 30px; color: white;">
+<div class="hotel-content" style="opacity: 0.7; transform: scale(0.9); transition: all 0.8s ease;">
+<h3 style="font-size: 1.5rem; margin-bottom: 15px;">Cloud<br>Citadel</h3>
+<p style="font-size: 0.9rem; line-height: 1.6; opacity: 0.9; margin-bottom: 20px;">
+Swiss Alps suspended villa complex
+</p>
+<span style="font-size: 1.3rem; font-weight: 600;">From $3,200</span>
+</div>
+</div>
+
+<div class="hotel-island" data-island="jungle" style="position: absolute; top: 25%; right: 10%; width: 250px; height: 250px; border-radius: 50%; background: linear-gradient(45deg, #00b4d8 0%, #90e0ef 100%); box-shadow: 0 20px 50px rgba(0,0,0,0.2); z-index: 1; transition: all 1s ease; display: flex; flex-direction: column; justify-content: center; padding: 30px; color: white;">
+<div class="hotel-content" style="opacity: 0.7; transform: scale(0.9); transition: all 0.8s ease;">
+<h3 style="font-size: 1.2rem; margin-bottom: 10px;">Jungle<br>Treehouse</h3>
+<span style="font-size: 1.1rem; font-weight: 600;">From $1,200</span>
+</div>
+</div>
+
+<div class="hotel-island" data-island="desert" style="position: absolute; bottom: 15%; left: 20%; width: 280px; height: 280px; border-radius: 50%; background: linear-gradient(45deg, #0077b6 0%, #00b4d8 100%); box-shadow: 0 20px 50px rgba(0,0,0,0.2); z-index: 1; transition: all 1s ease; display: flex; flex-direction: column; justify-content: center; padding: 30px; color: white;">
+<div class="hotel-content" style="opacity: 0.7; transform: scale(0.9); transition: all 0.8s ease;">
+<h3 style="font-size: 1.2rem; margin-bottom: 10px;">Desert<br>Mirage</h3>
+<span style="font-size: 1.1rem; font-weight: 600;">From $1,500</span>
+</div>
+</div>
+</div>
+
+<div class="island-nav" style="position: absolute; bottom: 50px; left: 50%; transform: translateX(-50%); display: flex; gap: 15px; z-index: 10;">
+<button class="nav-dot active" data-island="main" style="width: 12px; height: 12px; border-radius: 50%; background: #ff7e47; border: none; cursor: pointer; transition: all 0.3s ease;"></button>
+<button class="nav-dot" data-island="ocean" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,126,71,0.3); border: none; cursor: pointer; transition: all 0.3s ease;"></button>
+<button class="nav-dot" data-island="cloud" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,126,71,0.3); border: none; cursor: pointer; transition: all 0.3s ease;"></button>
+<button class="nav-dot" data-island="jungle" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,126,71,0.3); border: none; cursor: pointer; transition: all 0.3s ease;"></button>
+<button class="nav-dot" data-island="desert" style="width: 12px; height: 12px; border-radius: 50%; background: rgba(255,126,71,0.3); border: none; cursor: pointer; transition: all 0.3s ease;"></button>
+</div>
+</section>
+
+<section class="contact-section" style="padding: 100px 5%; background-color: #f8f9fa; position: relative;">
+<div class="container" style="max-width: 1200px; margin: 0 auto;">
+<div class="section-header" style="text-align: center; margin-bottom: 60px;">
+<span style="display: block; color: #ff7e47; font-weight: 600; letter-spacing: 3px; margin-bottom: 15px;">GET IN TOUCH</span>
+<h2 style="font-size: 2.8rem; color: #0f4c81; margin-bottom: 20px;">Contact Us</h2>
+<p style="color: #666; max-width: 700px; margin: 0 auto; line-height: 1.6; font-size: 1.1rem;">
+Have questions about your dream vacation? Our travel experts are here to help you plan the perfect getaway.
+</p>
+</div>
+
+<div class="contact-content" style="display: flex; flex-wrap: wrap; gap: 40px;">
+<div class="contact-form" style="flex: 1; min-width: 300px; background: white; padding: 40px; border-radius: 10px; box-shadow: 0 15px 40px rgba(0,0,0,0.1);">
+<form>
+<div class="form-group" style="margin-bottom: 25px;">
+<label style="display: block; margin-bottom: 8px; font-weight: 600; color: #0f4c81;">Your Name</label>
+<input type="text" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;">
+</div>
+<div class="form-group" style="margin-bottom: 25px;">
+<label style="display: block; margin-bottom: 8px; font-weight: 600; color: #0f4c81;">Email Address</label>
+<input type="email" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;">
+</div>
+<div class="form-group" style="margin-bottom: 25px;">
+<label style="display: block; margin-bottom: 8px; font-weight: 600; color: #0f4c81;">Phone Number</label>
+<input type="tel" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;">
+</div>
+<div class="form-group" style="margin-bottom: 25px;">
+<label style="display: block; margin-bottom: 8px; font-weight: 600; color: #0f4c81;">Your Message</label>
+<textarea rows="5" style="width: 100%; padding: 12px 15px; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem;"></textarea>
+</div>
+<button type="submit" style="background: #ff7e47; color: white; border: none; padding: 15px 40px; border-radius: 30px; font-weight: 600; cursor: pointer; transition: all 0.3s ease; width: 100%;">
+Send Message <i class="fas fa-paper-plane" style="margin-left: 10px;"></i>
+</button>
+</form>
+</div>
+
+<div class="contact-info" style="flex: 1; min-width: 300px;">
+<div style="background: #0f4c81; padding: 40px; border-radius: 10px; height: 100%; color: white;">
+<h3 style="font-size: 1.8rem; margin-bottom: 30px;">Our Contact Information</h3>
+
+<div class="contact-item" style="display: flex; align-items: flex-start; margin-bottom: 25px;">
+<div style="background: rgba(255,255,255,0.1); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 20px; flex-shrink: 0;">
+<i class="fas fa-map-marker-alt" style="font-size: 1.2rem;"></i>
+</div>
+<div>
+<h4 style="font-size: 1.2rem; margin-bottom: 5px;">Address</h4>
+<p style="opacity: 0.9; line-height: 1.6;">123 Luxury Travel Ave, Suite 100<br>New York, NY 10001</p>
+</div>
+</div>
+
+<div class="contact-item" style="display: flex; align-items: flex-start; margin-bottom: 25px;">
+<div style="background: rgba(255,255,255,0.1); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 20px; flex-shrink: 0;">
+<i class="fas fa-phone-alt" style="font-size: 1.2rem;"></i>
+</div>
+<div>
+<h4 style="font-size: 1.2rem; margin-bottom: 5px;">Phone</h4>
+<p style="opacity: 0.9; line-height: 1.6;">+1 (555) 123-4567<br>Mon-Fri: 9am - 6pm EST</p>
+</div>
+</div>
+
+<div class="contact-item" style="display: flex; align-items: flex-start; margin-bottom: 25px;">
+<div style="background: rgba(255,255,255,0.1); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-right: 20px; flex-shrink: 0;">
+<i class="fas fa-envelope" style="font-size: 1.2rem;"></i>
+</div>
+<div>
+<h4 style="font-size: 1.2rem; margin-bottom: 5px;">Email</h4>
+<p style="opacity: 0.9; line-height: 1.6;">info@voyage-luxury.com<br>support@voyage-luxury.com</p>
+</div>
+</div>
+
+<div class="social-links" style="margin-top: 40px;">
+<h4 style="font-size: 1.2rem; margin-bottom: 15px;">Follow Us</h4>
+<div style="display: flex; gap: 15px;">
+<a href="#" style="color: white; font-size: 1.3rem; opacity: 0.7; transition: all 0.3s ease;"><i class="fab fa-facebook-f"></i></a>
+<a href="#" style="color: white; font-size: 1.3rem; opacity: 0.7; transition: all 0.3s ease;"><i class="fab fa-twitter"></i></a>
+<a href="#" style="color: white; font-size: 1.3rem; opacity: 0.7; transition: all 0.3s ease;"><i class="fab fa-instagram"></i></a>
+<a href="#" style="color: white; font-size: 1.3rem; opacity: 0.7; transition: all 0.3s ease;"><i class="fab fa-linkedin-in"></i></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="footer" style="background-color: #0f4c81; color: white; padding: 80px 5% 30px; position: relative;">
+<div class="footer-container" style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px;">
+
+<div class="footer-column" style="flex: 1; min-width: 250px;">
+<div class="logo" style="display: flex; align-items: center; margin-bottom: 25px;">
+<i class="fas fa-plane-departure" style="font-size: 2rem; margin-right: 10px; transform: rotate(-45deg);"></i>
+<span style="font-size: 1.8rem; font-weight: 700;">Voyage</span>
+</div>
+<p style="line-height: 1.6; margin-bottom: 20px; opacity: 0.9;">
+Crafting unforgettable luxury travel experiences since 2010. We specialize in creating personalized journeys to the world's most breathtaking destinations.
+</p>
+<div class="footer-social" style="display: flex; gap: 15px; margin-top: 30px;">
+<a href="#" style="color: white; font-size: 1.2rem; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+<i class="fab fa-facebook-f"></i>
+</a>
+<a href="#" style="color: white; font-size: 1.2rem; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+<i class="fab fa-twitter"></i>
+</a>
+<a href="#" style="color: white; font-size: 1.2rem; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+<i class="fab fa-instagram"></i>
+</a>
+<a href="#" style="color: white; font-size: 1.2rem; width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+<i class="fab fa-linkedin-in"></i>
+</a>
+</div>
+</div>
+
+<div class="footer-column" style="flex: 1; min-width: 250px;">
+<h3 style="font-size: 1.5rem; margin-bottom: 25px; position: relative; padding-bottom: 15px;">
+Quick Links
+<span style="position: absolute; bottom: 0; left: 0; width: 50px; height: 3px; background: #ff7e47;"></span>
+</h3>
+<ul style="list-style: none;">
+<li style="margin-bottom: 12px;">
+<a href="#" style="color: white; text-decoration: none; opacity: 0.9; transition: all 0.3s ease; display: inline-block; position: relative; padding-left: 20px;">
+<i class="fas fa-chevron-right" style="position: absolute; left: 0; top: 50%; transform: translateY(-50%); font-size: 0.8rem; color: #ff7e47;"></i>
+Home
+</a>
+</li>
+<li style="margin-bottom: 12px;">
+<a href="#" style="color: white; text-decoration: none; opacity: 0.9; transition: all 0.3s ease; display: inline-block; position: relative; padding-left: 20px;">
+<i class="fas fa-chevron-right" style="position: absolute; left: 0; top: 50%; transform: translateY(-50%); font-size: 0.8rem; color: #ff7e47;"></i>
+Destinations
+</a>
+</li>
+<li style="margin-bottom: 12px;">
+<a href="#" style="color: white; text-decoration: none; opacity: 0.9; transition: all 0.3s ease; display: inline-block; position: relative; padding-left: 20px;">
+<i class="fas fa-chevron-right" style="position: absolute; left: 0; top: 50%; transform: translateY(-50%); font-size: 0.8rem; color: #ff7e47;"></i>
+Luxury Hotels
+</a>
+</li>
+<li style="margin-bottom: 12px;">
+<a href="#" style="color: white; text-decoration: none; opacity: 0.9; transition: all 0.3s ease; display: inline-block; position: relative; padding-left: 20px;">
+<i class="fas fa-chevron-right" style="position: absolute; left: 0; top: 50%; transform: translateY(-50%); font-size: 0.8rem; color: #ff7e47;"></i>
+Special Offers
+</a>
+</li>
+<li style="margin-bottom: 12px;">
+<a href="#" style="color: white; text-decoration: none; opacity: 0.9; transition: all 0.3s ease; display: inline-block; position: relative; padding-left: 20px;">
+<i class="fas fa-chevron-right" style="position: absolute; left: 0; top: 50%; transform: translateY(-50%); font-size: 0.8rem; color: #ff7e47;"></i>
+About Us
+</a>
+</li>
+</ul>
+</div>
+
+<div class="footer-column" style="flex: 1; min-width: 250px;">
+<h3 style="font-size: 1.5rem; margin-bottom: 25px; position: relative; padding-bottom: 15px;">
+Contact Us
+<span style="position: absolute; bottom: 0; left: 0; width: 50px; height: 3px; background: #ff7e47;"></span>
+</h3>
+<ul style="list-style: none;">
+<li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+<i class="fas fa-map-marker-alt" style="color: #ff7e47; margin-right: 15px; font-size: 1.1rem; margin-top: 3px;"></i>
+<span style="opacity: 0.9; line-height: 1.6;">123 Luxury Travel Ave, Suite 100<br>New York, NY 10001</span>
+</li>
+<li style="margin-bottom: 15px; display: flex; align-items: center;">
+<i class="fas fa-phone-alt" style="color: #ff7e47; margin-right: 15px; font-size: 1.1rem;"></i>
+<span style="opacity: 0.9;">+1 (555) 123-4567</span>
+</li>
+<li style="margin-bottom: 15px; display: flex; align-items: center;">
+<i class="fas fa-envelope" style="color: #ff7e47; margin-right: 15px; font-size: 1.1rem;"></i>
+<span style="opacity: 0.9;">info@voyage-luxury.com</span>
+</li>
+<li style="margin-bottom: 15px; display: flex; align-items: center;">
+<i class="fas fa-clock" style="color: #ff7e47; margin-right: 15px; font-size: 1.1rem;"></i>
+<span style="opacity: 0.9;">Mon-Fri: 9am - 6pm EST</span>
+</li>
+</ul>
+</div>
+
+<div class="footer-column" style="flex: 1; min-width: 250px;">
+<h3 style="font-size: 1.5rem; margin-bottom: 25px; position: relative; padding-bottom: 15px;">
+Newsletter
+<span style="position: absolute; bottom: 0; left: 0; width: 50px; height: 3px; background: #ff7e47;"></span>
+</h3>
+<p style="line-height: 1.6; margin-bottom: 20px; opacity: 0.9;">
+Subscribe to our newsletter for exclusive travel deals and luxury destination insights.
+</p>
+<form style="display: flex; margin-bottom: 20px;">
+<input type="email" placeholder="Your Email" style="flex: 1; padding: 12px 15px; border: none; border-radius: 30px 0 0 30px; font-size: 1rem;">
+<button type="submit" style="background: #ff7e47; color: white; border: none; padding: 0 20px; border-radius: 0 30px 30px 0; cursor: pointer; transition: all 0.3s ease;">
+<i class="fas fa-paper-plane"></i>
+</button>
+</form>
+<div class="payment-methods" style="margin-top: 30px;">
+<h4 style="font-size: 1rem; margin-bottom: 15px; opacity: 0.9;">We Accept:</h4>
+<div style="display: flex; gap: 10px; flex-wrap: wrap;">
+<i class="fab fa-cc-visa" style="font-size: 1.8rem; opacity: 0.8;"></i>
+<i class="fab fa-cc-mastercard" style="font-size: 1.8rem; opacity: 0.8;"></i>
+<i class="fab fa-cc-amex" style="font-size: 1.8rem; opacity: 0.8;"></i>
+<i class="fab fa-cc-paypal" style="font-size: 1.8rem; opacity: 0.8;"></i>
+</div>
+</div>
+</div>
+</div>
+
+
+</footer>
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+<script src="scripte.js"></script>
+</body>
+</html>
